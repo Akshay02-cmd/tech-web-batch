@@ -39,20 +39,18 @@ This repository brings together learning materials and hands-on work from the Te
 
 ## Contributors
 
-Thanks to everyone who contributes lessons and daily practice. Select a profile photo to visit that contributor's GitHub profile.
+Thanks to everyone who contributes lessons and daily practice. Select a profile photo or name to visit that contributor's GitHub profile. Contribution counts reflect commits recorded for this repository.
 
 <table>
-  <tr>
-    <td align="center"><a href="https://github.com/Akshay02-cmd"><img src="https://github.com/Akshay02-cmd.png?size=96" width="72" alt="Akshay02-cmd's profile photo"><br>Akshay02-cmd<br><sub>Owner</sub></a></td>
-    <td align="center"><a href="https://github.com/adityapatil182006-netizen"><img src="https://github.com/adityapatil182006-netizen.png?size=96" width="72" alt="Aditya Patil's profile photo"><br>Aditya Patil</a></td>
-    <td align="center"><a href="https://github.com/ankitasarode69"><img src="https://github.com/ankitasarode69.png?size=96" width="72" alt="Ankita Sarode's profile photo"><br>Ankita Sarode</a></td>
-    <td align="center"><a href="https://github.com/kartikihasnale99"><img src="https://github.com/kartikihasnale99.png?size=96" width="72" alt="Kartiki Hasnale's profile photo"><br>Kartiki Hasnale</a></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://github.com/siddhisachinsangale10-glitch"><img src="https://github.com/siddhisachinsangale10-glitch.png?size=96" width="72" alt="Siddhi Sangle's profile photo"><br>Siddhi Sangle</a></td>
-    <td align="center"><a href="https://github.com/SrushtiPawar123"><img src="https://github.com/SrushtiPawar123.png?size=96" width="72" alt="Srushti Pawar's profile photo"><br>Srushti Pawar</a></td>
-    <td align="center"><a href="https://github.com/chavantanvi490-hash"><img src="https://github.com/chavantanvi490-hash.png?size=96" width="72" alt="Tanvi Chavan's profile photo"><br>Tanvi Chavan</a></td>
-  </tr>
+  <tr><td><a href="https://github.com/Akshay02-cmd"><img src="https://github.com/Akshay02-cmd.png?size=96" width="64" height="64" style="border-radius:50%" alt="Akshay02-cmd's profile photo"></a></td><td><strong><a href="https://github.com/Akshay02-cmd">Akshay02-cmd</a></strong> · Owner<br>17 contributions</td></tr>
+  <tr><td><a href="https://github.com/siddhisachinsangale10-glitch"><img src="https://github.com/siddhisachinsangale10-glitch.png?size=96" width="64" height="64" style="border-radius:50%" alt="Siddhi Sangle's profile photo"></a></td><td><strong><a href="https://github.com/siddhisachinsangale10-glitch">Siddhi Sangle</a></strong><br>4 contributions</td></tr>
+  <tr><td><a href="https://github.com/ankitasarode69"><img src="https://github.com/ankitasarode69.png?size=96" width="64" height="64" style="border-radius:50%" alt="Ankita Sarode's profile photo"></a></td><td><strong><a href="https://github.com/ankitasarode69">Ankita Sarode</a></strong><br>2 contributions</td></tr>
+  <tr><td><a href="https://github.com/SrushtiPawar123"><img src="https://github.com/SrushtiPawar123.png?size=96" width="64" height="64" style="border-radius:50%" alt="Srushti Pawar's profile photo"></a></td><td><strong><a href="https://github.com/SrushtiPawar123">Srushti Pawar</a></strong><br>2 contributions</td></tr>
+  <tr><td><a href="https://github.com/patilishita2007-afk"><img src="https://github.com/patilishita2007-afk.png?size=96" width="64" height="64" style="border-radius:50%" alt="Ishita Patil's profile photo"></a></td><td><strong><a href="https://github.com/patilishita2007-afk">Ishita Patil</a></strong><br>2 contributions</td></tr>
+  <tr><td><a href="https://github.com/chavantanvi490-hash"><img src="https://github.com/chavantanvi490-hash.png?size=96" width="64" height="64" style="border-radius:50%" alt="Tanvi Chavan's profile photo"></a></td><td><strong><a href="https://github.com/chavantanvi490-hash">Tanvi Chavan</a></strong><br>2 contributions</td></tr>
+  <tr><td><a href="https://github.com/adityapatil182006-netizen"><img src="https://github.com/adityapatil182006-netizen.png?size=96" width="64" height="64" style="border-radius:50%" alt="Aditya Patil's profile photo"></a></td><td><strong><a href="https://github.com/adityapatil182006-netizen">Aditya Patil</a></strong><br>1 contribution</td></tr>
+  <tr><td><a href="https://github.com/kartikihasnale99"><img src="https://github.com/kartikihasnale99.png?size=96" width="64" height="64" style="border-radius:50%" alt="Kartiki Hasnale's profile photo"></a></td><td><strong><a href="https://github.com/kartikihasnale99">Kartiki Hasnale</a></strong><br>1 contribution</td></tr>
+  <tr><td><a href="https://github.com/shravanibhandare31"><img src="https://github.com/shravanibhandare31.png?size=96" width="64" height="64" style="border-radius:50%" alt="Shravani Bhandare's profile photo"></a></td><td><strong><a href="https://github.com/shravanibhandare31">Shravani Bhandare</a></strong><br>1 contribution</td></tr>
 </table>
 
 ## How to contribute
