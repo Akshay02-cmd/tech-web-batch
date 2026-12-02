@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Tag</title>
+</head>
+
+<body>
+
+    <form action="/submit.html" method="post">
+
+        <label for="name">Name:</label>
+        <input type="text" name="name" id="name">
+
+        <br>
+        <br>
+
+        <label for="username">Username:</label>
+        <input type="text" id="username">
+
+        <br>
+        <br>
+
+        <label for="name">email:</label>
+        <input type="email" id="email">
+        
+        <br>
+        <br>
+
+        <label for="password">password:</label>
+        <input type="text" id="password" id="password">
+
+        <br>
+        <br>
+
+        <label for="Gender">gender:</label>
+        <label for="Male"> Male:</label>
+        <input type="radio" id="male"name="gender"value="male">
+        <label for="female">Female:</label>
+        <input type="radio" id="female" >
+        
+        <br>
+        <br>
+
+        <label for="Country">Country</label>
+        <select id="country" name="country">
+            <option value="usa">USA</option>
+            <option value="canada">Canada</option>
+            <option value="uk">UK</option>
+            <option value="australia">Australia</option></select>
+
+        </select>
+
+        <br>
+        <br>
+
+        <label for="bio">Bio:</label> <br>
+        <textarea id="bio" name="bio" rows="4" cols="50"></textarea>
+        <input type="checkbox" id="subscribe" name="subscribe" virtualkeyboardpolicy="true">
+        <label for="subscribe">Subscribe to newsletter</label> <br>
+        <button type="reset">Reset</button>
+        <input type="submit" value="Submit" />
+    
+        </form>
+
+</body>
+</html>
