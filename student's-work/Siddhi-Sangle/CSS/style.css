@@ -1,0 +1,14 @@
+body{
+    font-family: monospace;
+}
+
+h1{
+    color: red;
+}
+p{
+    color: blue;
+    background-color: yellow;
+}
+h3{
+    color: green;
+}
