@@ -1,0 +1,16 @@
+h1{
+    color:red;
+    font-family: sans-serif;
+}
+
+h3{
+    color: rgb(176, 20, 176);
+    
+}
+p{
+    background-color: aquamarine;
+    color: brown;
+    span{
+        color: blue;
+    }
+}

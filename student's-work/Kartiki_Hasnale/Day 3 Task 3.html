@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Form</title>
+</head>
+<body>
+    <h1>Filling the Form</h1>
+    <form action="/submit.html" method="post">
+      <label for="name">Name:</label>
+      <input type="text" name="name" id="name" required>
+
+      <br>
+      <br>
+
+      <label for="email">Email:</label>
+      <input type="text" name="email" id="email" required>
+
+      <br>
+      <br>
+
+      <label for="password">Password:</label>
+      <input type="text" name="password" id="password" required>
+
+      <br>
+      <br>
+
+      <label for="gender">Gender:</label>
+      <label for="male">Male</label>
+      <input type="radio" name="male" id="gender">
+      <label for="female">Female</label>
+      <input type="radio" name="female" id="gender">
+
+      <br>
+      <br>
+
+      <label for="country">Country:</label>
+      <select>
+        <option value="USA">USA</option>
+        <option value="India">India</option>
+        <option value="Japan">Japan</option>
+        <option value="Korea">Korea</option>
+      </select>
+
+      <br>
+      <br>
+
+      <label for="Bio">Bio:</label>
+      <br>
+      <textarea name="Bio" id="Bio"></textarea>
+
+      <br>
+      <br>
+
+      <input type="checkbox" id="checkbox">
+      <label for="checkbox">Subscribe to newsletter</label>
+
+      <br>
+      <br>
+
+      <input type="button" id="reset" value="Reset">
+      <input type="submit" id="submit" value="Submit">
+      
+    </form>
+  </body>
+</html>
