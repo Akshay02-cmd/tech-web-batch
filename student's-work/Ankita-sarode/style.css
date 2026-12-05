@@ -1,0 +1,19 @@
+body{
+    background-color: yellow;
+}
+
+h1{
+    background-color:rgb(255, 0, 230)
+
+}
+h3{
+    color:brown;
+}
+p{
+    background-color: lightgoldenrodyellow;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+article{
+    background-color: lightblue;
+}
