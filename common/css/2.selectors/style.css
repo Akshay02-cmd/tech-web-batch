@@ -1,0 +1,38 @@
+body{
+    background-color: papayawhip;
+}
+
+h2{
+    text-align: center;
+    font-size: 42px;
+    background-color: rgb(78, 117, 180);
+}
+
+h3{
+    text-align: center;
+    font-size: 28px;
+}
+#first{
+    background-color: brown;
+}
+#second{
+    background-color: aquamarine;
+}
+#third{
+    background-color: palegreen;
+}
+.one{
+    background-color: cadetblue;
+    font-style: italic;
+}
+.two{
+    background-color: palevioletred;
+    font-weight: 800;
+}
+.three{
+    background-color:navajowhite;
+    font-family: monospace;
+}
+p span{
+    font-size: 40px;
+}

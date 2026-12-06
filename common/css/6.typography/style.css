@@ -1,0 +1,13 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-optical-sizing: auto;
+}
+
+.container{
+    border: 2px dashed red;
+    font-size: 26px;
+    /* show how the padding and margin work */
+}

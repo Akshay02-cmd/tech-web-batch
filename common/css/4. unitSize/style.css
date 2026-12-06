@@ -1,0 +1,22 @@
+
+h2{
+    font-size: 2rem;
+}
+p{
+    font-size: 0.75rem;
+}
+.percent{
+    font-size: 200%;
+}
+#three{
+    font-size: 1.75em;
+}
+.red{
+    border: 2px solid black;
+    width: 50vw;
+}
+#one{
+    border: 1px dashed black;
+    max-height: 30vh;
+    height: 30vh;
+}

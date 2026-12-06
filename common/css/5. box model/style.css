@@ -1,0 +1,11 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    border: 2px dashed red;
+    font-size: 26px;
+    /* show how the padding and margin work */
+}
