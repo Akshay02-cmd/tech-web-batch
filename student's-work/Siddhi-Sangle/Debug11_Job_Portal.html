@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find your next job">
+  <title>JobConnect</title>
+</head>
+<body>
+<header>
+  <img src="https://placehold.co/100x50" alt="JobConnect logo">
+  <h1>JobConnect</h1>
+  <nav>
+    <ul>
+      <li><a href="#jobs">Jobs</a></li>
+      <li><a href="#companies">Companies</a></li>
+      <li><a href="#resources">Resources</a></li>
+      <li><a href="#login">Login</a></li>
+      <li><a href="#signup">Sign Up</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<section>
+  <h2>Find your dream job</h2>
+  <form action="/search" method="get">
+    <input type="text" name="keyword" placeholder="Job title">
+    <input type="text" name="location" placeholder="Location">
+    <select name="category">
+      <option>IT</option>
+      <option>Finance</option>
+      <option>Marketing</option>
+    </select>
+    <input type="submit" value="Search">
+  </form>
+</section>
+<section id="jobs">
+  <h2>Latest Jobs</h2>
+  <table border="1">
+    <tr>
+      <th>Job Title</th>
+      <th>Company</th>
+      <th>Location</th>
+      <th>Salary</th>
+      <th>Type</th>
+      <th>Apply</th>
+    </tr>
+    <tr>
+      <td>Web Developer</td>
+      <td>Techify</td>
+      <td>Nashik</td>
+      <td>4 LPA</td>
+      <td>Full-time</td>
+      <td><a href="#apply">Apply</a></td>
+    </tr>
+    <tr>
+      <td>UI Designer</td>
+      <td>Pixelcraft</td>
+      <td>Pune</td>
+      <td>5 LPA</td>
+      <td>Full-time</td>
+      <td><a href="#apply">Apply</a></td>
+    </tr>
+    <tr>
+      <td>Data Analyst</td>
+      <td>Insightly</td><td>Mumbai</td>
+      <td>6 LPA</td>
+      <td>Null</td>
+      <td><a href="#apply">Apply</a></td>
+    </tr>
+    <tr>
+      <td>Accountant</td><td>FinCorp</td><td>Nashik</td><td>3 LPA</td><td>Part-time</td><td><a href="#apply">Apply</a></td></tr>
+    <tr><td>QA Tester</td><td>Testly</td><td>Pune</td><td>4 LPA</td><td>Full-time</td><td><a href="#apply">Apply</a></td></tr>
+    <tr><td>Marketing Exec</td><td>AdWave</td><td>Mumbai</td><td>3.5 LPA</td><td>Full-time</td><td><a href="#apply">Apply</a></td></tr>
+    <tr><td>Support Agent</td><td>HelpDesk</td><td>Nashik</td><td>2.5 LPA</td><td>Remote</td><td><a href="#apply">Apply</a></td></tr>
+    <tr><td>HR Executive</td><td>PeopleFirst</td><td>Pune</td><td>3 LPA</td><td>Full-time</td><td><a href="#apply">Apply</a></td></tr>
+  </table>
+</section>
+
+<section id="companies">
+  <h2>Top Companies</h2>
+  <table>
+    <tr>
+      <td><a href="#"><img src="https://placehold.co/100x50" alt="Techify"></a></td>
+      <td><a href="#"><img src="https://placehold.co/100x50" alt="Pixelcraft"></a></td>
+      <td><a href="#"><img src="https://placehold.co/100x50" alt="xyz"></a></td>
+    </tr>
+    <tr>
+      <td><a href="#"><img src="https://placehold.co/100x50" alt="FinCorp"></a></td>
+      <td><a href="#"><img src="https://placehold.co/100x50" alt="Testly"></a></td>
+      <td><a href="#"><img src="https://placehold.co/100x50" alt="AdWave"></a></td>
+    </tr>
+  </table>
+</section>
+
+<section id="tips">
+  <h2>Career Tips</h2>
+  <dl>
+    <dt>Tailor your resume</dt>
+    <dd>Match it to the job.</dd>
+    <dt>Practice interviews</dt><dd>Use mock interviews.</dd>
+    <dt>Network</dt><dd>Connect on LinkedIn.</dd>
+    <dt>Learn continuously</dt><dd>Take online courses.</dd>
+    <dt>Follow up</dt><dd>Send a thank-you email.</dd>
+  </dl>
+</section>
+
+<section>
+  <h2>Resume Checklist</h2>
+  <ul>
+    <li><input type="checkbox">Contact details added</li>
+    <li><input type="checkbox"> Education listed</li>
+    <li><input type="checkbox"> Skills listed</li>
+    <li><input type="checkbox"> No spelling mistakes</li>
+  </ul>
+</section>
+
+<section id="signup">
+  <h2>Sign Up</h2>
+  <form action="/signup" method="post">
+    <label for="fname">Full name</label>
+    <input type="text" id="fname" name="fname"><br>
+    <label for="mail">Email</label>
+    <input type="email" id="mail" name="mail"><br>
+    <label for="pw">Password</label>
+    <input type="password" id="pw" name="pw"><br>
+    <label for="pw2">Confirm password</label>
+    <input type="password" id="pw2" name="pw2"><br>
+    <label for="mob">Mobile</label>
+    <input type="tel" id="mob" name="mob"><br>
+    <label for="dob">Date of birth</label>
+    <input type="date" id="dob" name="dob"><br>
+   <label for="gender">Gender :</label>
+    <input type="radio" name="gender" value="m"> Male
+    <input type="radio" name="gender" value="f"> Female<br>
+    <label for="qual">Qualification</label>
+    <select id="qual" name="qual">
+      <option>Graduate</option>
+      <option>Post-graduate</option>
+    </select><br>
+    <label for="skills">Skills (choose several)</label>
+    <select id="skills" name="skills">
+      <option>HTML</option>
+      <option>CSS</option>
+      <option>Python</option>
+    </select><br>
+    <input type="checkbox" name="terms"> I agree to the terms<br>
+    <input type="submit" value="Register">
+     <input type="reset" value="Reset">
+  </form>
+</section>
+
+<section id="apply">
+  <h2>Job Application</h2>
+  <form action="/apply" method="post">
+    <fieldset>
+      <legend>Personal Info</legend>
+      <input type="text" name="name" placeholder="Full name" required>
+      <input type="email" name="email" placeholder="Email" required maxlength="50">
+    </fieldset>
+    <fieldset>
+      <legend>Education</legend>
+      <input type="text" name="degree" placeholder="Degree">
+      <input type="number" name="year" placeholder="Passing year">
+    </fieldset>
+    <fieldset>
+      <legend>Experience</legend>
+      <input type="number" name="exp" placeholder="Years" min="0">
+    </fieldset>
+    <fieldset>
+      <legend>Documents</legend>
+      Resume: <input type="file" name="resume"><br>
+      Photo: <input type="file" name="photo" accept="image/*">
+    </fieldset>
+    <label for="cover">Cover letter</label><br>
+    <textarea id="cover" name="cover" rows="5" cols="40" required placeholder="Write here"></textarea><br>
+    <button type="submit">Submit</button>
+  </form>
+</section>
+
+<aside>
+  <h3>Featured Jobs</h3>
+  <ul>
+    <li>Web Developer - Techify</li>
+    <li>UI Designer - Pixelcraft</li>
+  </ul>
+  <blockquote>"I got my job in two weeks!" 
+    <cite>Sneha </cite>
+  </blockquote>
+</aside>
+</main>
+
+<footer>
+  <address>JobConnect, IT Park, Nashik<br>Email: help@jobconnect.com</address>
+  <table>
+    <tr>
+      <td><a href="#">About</a></td>
+      <td><a href="#">Careers</a></td>
+      <td><a href="#">Blog</a></td>
+    </tr>
+  </table>
+  <p>&copy; 2026 JobConnect | <a href="#">Privacy Policy</a> | <a href="#">Terms</a></p>
+</footer>
+</body>
+</html>
