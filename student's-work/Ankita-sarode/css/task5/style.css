@@ -1,0 +1,65 @@
+h1{
+    text-align: center;
+    background-color: brown;
+    font-size: 50px;
+}
+.f{
+    color: blueviolet;
+    background-color: lightgoldenrodyellow;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+text-align: center;
+}
+#s{
+    color: aqua;
+    font-style: italic;
+    font-weight: 500px;
+    font-size: 40px;
+    background-color: rgb(136, 14, 188);
+    text-align: center;
+    
+}
+.red{
+    color: rgb(97, 9, 9);
+}
+.red2{
+     color: rgb(87, 4, 4);
+
+}
+.red3{
+     color: rgb(61, 6, 6);
+
+}
+#red3{
+     color: rgb(227, 12, 12);
+
+}
+body{
+    background-color: bisque;
+    margin:20px;
+    height: 10px;
+    
+
+}
+.class{
+    background-color: aquamarine;
+}
+#wildlife{
+    background-color: blueviolet;
+}
+#flowers{
+    color: rgb(250, 247, 247);
+    font-weight: 200;
+    background-color: rgb(92, 85, 85);
+}
+.class{
+    background:lightcoral;
+}
+#landscapes{
+    margin-top: 20px;
+    background-color: blanchedalmond;
+font-style: italic;
+}
+span{
+    font-size: 30px;
+    color:blue
+}

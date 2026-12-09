@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sunrise College</title>
+</head>
+<body>
+<header>
+  <img src="https://placehold.co/90x90" alt="College logo">
+  <h1>Sunrise College</h1>
+  <nav>
+    <ul>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#admission">Admissions</a></li>
+      <li><a href="#facilities">Facilities</a></li>
+      <li><a href="#notice">Notice Board</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <p><b>Admissions open for 2027 batch!</b></p>
+</header>
+
+<main>
+<section>
+  <h2>Principal's Message</h2>
+  <figure>
+    <img src="https://placehold.co/150x180" alt="Principal photo">
+  </figure>
+  <figcaption>Dr. S. Patil, Principal</figcaption>
+  <p><font size="5">Welcome to Sunrise College, where learning meets values.</font></p>
+</section>
+
+<section id="courses">
+  <h2>Courses Offered</h2>
+  <table border="1">
+    <thead>
+      <tr><th>Course</th><th>Duration</th><th>Seats</th><th>Fees</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>B.E. Computer</td><td>4 years</td><td>120</td><td>90,000</td></tr>
+      <tr><td>B.E. Civil</td><td>4 years</td><td>60</td><td>30,000</td></tr>
+      <tr><td>MBA</td><td>2 years</td><td>60</td><td>80,000</td></tr>
+      <tr><td>BBA</td><td>3 years</td><td>60</td><td>70,000</td></tr>
+      <tr><td>B.Sc</td><td>3 years</td><td>90</td><td>40,000</td></tr>
+      <tr><td>B.Com</td><td>3 years</td><td>100</td><td>35,000</td></tr>
+    </tbody>
+    <tfoot>
+      <tr><td colspan="4">Fees are per year</td></tr>
+    </tfoot>
+  </table>
+</section>
+
+<section id="facilities">
+  <h2>Facilities</h2>
+  <ul>
+    <li><img src="https://placehold.co/50x50" alt="Library"> Library</li>
+    <li><img src="https://placehold.co/50x50" alt="Labs"> Labs</li>
+    <li><img src="https://placehold.co/50x50"> Sports ground</li>
+    <li><img src="https://placehold.co/50x50" alt="Canteen"> Canteen</li>
+    <div>Hostel</div>
+    <li><img src="https://placehold.co/50x50" alt="Wi-Fi"> Wi-Fi</li>
+  </ul>
+</section>
+
+<section id="notice">
+  <h2>Notice Board</h2>
+  <ul>
+    <li><time datetime="2026-12-10">10 Dec 2026</time> - Exam timetable <a href="exam.pdf" download>Download</a></li>
+    <li><time datetime="12-15-2026">15 Dec 2026</time> - Holiday notice <a href="holiday.pdf" download>Download</a></li>
+    <li><time datetime="2026-12-20">20 Dec 2026</time> - Fee reminder <a href="fees.pdf" download>Download</a></li>
+  </ul>
+</section>
+
+<section>
+  <h2>Class Timetable</h2>
+  <table border="1">
+    <tr><th>Day</th><th>9-10</th><th>10-11</th><th>11-12</th></tr>
+    <tr><td>Mon</td><td colspan="2">Maths Lab</td><td>English</td></tr>
+    <tr><td>Tue</td><td rowspan="2">Physics</td><td rowspan="2" >Chem</td><td rowspan="2">Maths</td></tr>
+    <tr><td>Wed</td><td rowspan="3">Free</td></tr>
+  </table>
+</section>
+
+<section id="admission">
+  <h2>Admission Form</h2>
+  <form action="/apply" method="post">
+    <fieldset>
+      <legend>Personal Details</legend>
+      Name: <input type="text" name="name" required><br>
+      Date of birth: <input type="date" name="dob"><br>
+    </fieldset>
+    <fieldset>
+      <legend>Contact Details</legend>
+      Email: <input type="email" name="email"><br>
+      Phone: <input type="tel" name="phone" maxlength="10"><br>
+    </legend>
+    <fieldset>
+      Course: <select name="course"><option value="B.E">B.E.</option><option value="MBA">MBA</option></select><br>
+      Marks: <input type="number" name="marks" min="0" max="100"><br>
+      Photo: <input type="image" name="photo"><br>
+    </fieldset>
+    <input type="checkbox" name="declare"> I declare the details are true.<br>
+    <button>Submit</button>
+  </form>
+</section>
+
+<section>
+  <h2>Find Us</h2>
+  <iframe src="https://www.openstreetmap.org/export/embed.html" width="400" height="250" frameborder="0">
+</section>
+</main>
+
+<footer id="contacts">
+  <address>Sunrise College, College Road, Nashik<br>Phone: 0253-1234567</address>
+  <p>Quick links: <a href="#courses">Courses</a> | <a href="#notice">Notices</a></p>
+  <p>&copy; 2026 Sunrise College </p><a href="#top">Back to top</a>
+</footer>
+
+</body>
+</html>
