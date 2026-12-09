@@ -1,0 +1,38 @@
+
+body {
+    background-color: lightblue;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1 {
+    color: darkblue;
+    background-color: lightyellow;
+}
+
+h2 {
+    color: red;
+}
+
+h3 {
+    color: green;
+    font-style: normal;
+}
+
+h4 {
+    color: purple;
+    font-style: italic;
+}
+
+h5 {
+    color: brown;
+}
+
+h6 {
+    color: darkorange;
+}
+
+p {
+    color: black;
+    font-size: 18px;
+}
