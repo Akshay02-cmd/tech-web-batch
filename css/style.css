@@ -1,0 +1,30 @@
+
+body{
+    background-color: rgb(151, 242, 202);
+    font-family: Arial, sans-serif;
+    color: #92bcff;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+header{
+    background-color: #5120cd;
+    text-align: center;
+    padding: 20px;
+}
+
+h1{
+    color: #3ca365;
+    font-size: 40px;
+    font-family: Georgia, serif;
+}
+
+h2{
+    color: #168C83;
+    font-size: 28px;
+}
+
+p{
+    color: #4d6d99;
+    font-size: 18px;
+}
