@@ -6,13 +6,17 @@
 
 Students can explore shared lessons, practice what they learn, and upload completed tasks to their own folders.
 
-[Lessons](#lessons) · [Student work](#student-work) · [Contributors](#contributors) · [How to contribute](#how-to-contribute)
+[Lessons](#lessons) · [Collaborative project](#collaborative-project) · [Student work](#student-work) · [Contributors](#contributors) · [How to contribute](#how-to-contribute)
 
 </div>
 
 ## About
 
 This repository brings together learning materials and hands-on work from the Tech Web Batch. Shared HTML lessons live in `common/html`, while each student's projects are collected in their own folder under `student's-work`.
+
+## Collaborative project
+
+Students can contribute pages to the shared [TechNova 2027 project](project/technova-2027/README.md).
 
 ## Lessons
 
