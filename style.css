@@ -1,20 +1,168 @@
-body{
-    font-family: monospace;
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-h1{
-    color: magenta
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e9eef2;
+    color: #333;
+    line-height: 1.6;
+    padding: 40px 20px;
 }
 
-p{
-    background-color: royalblue;
+.page {
+    max-width: 850px;
+    margin: auto;
+    background-color: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
 }
 
-h3{
-    color: green;
+
+header {
+    border-bottom: 2px solid #777;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
 }
 
-p span{
-    font-size: 30px;
+header h2 {
+    font-size: 32px;
+    color: #172b4d;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-family: Georgia, serif;
+    font-size: 16px;
     font-style: italic;
+    color: #64748b;
+}
+
+
+main {
+    border-bottom: 2px solid #777;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+}
+
+h3 {
+    color: #26384d;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+main p {
+    font-size: 15px;
+    color: #444;
+}
+
+section {
+    border-bottom: 2px solid #777;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+}
+
+
+section ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+}
+
+section ul li {
+    background-color: #f5b800;
+    color: #222;
+    padding: 5px 12px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+section h3 {
+    margin-bottom: 15px;
+}
+
+section p {
+    font-size: 14px;
+    color: #6a6565;
+    margin-bottom: 12px;
+}
+
+
+.project-card {
+    border: 1px solid #d1d5db;
+    border-left: 6px solid;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+
+.notes {
+    background-color: #fff0f0;
+    border-left-color: #ff4757;
+}
+
+
+.recipe {
+    background-color: #f3e8ff;
+    border-left-color: #8e44ad;
+}
+
+
+.portfolio {
+    background-color: #e0f7f4;
+    border-left-color: #00b894;
+}
+
+
+.project-card p {
+    margin-bottom: 0;
+    color: #444;
+    font-size: 14px;
+}
+
+
+a {
+    color: #2455a4;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: #f0c15b;
+}
+
+
+footer section {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .page {
+        padding: 20px;
+    }
+
+    header h2 {
+        font-size: 26px;
+    }
+
+    h3 {
+        font-size: 19px;
+    }
+
+    section ul {
+        gap: 8px;
+    }
 }
