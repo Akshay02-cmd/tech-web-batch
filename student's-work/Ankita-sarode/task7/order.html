@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Coffee</title>
+    <link rel="stylesheet" href="order.css">
+</head>
+<body>
+     <h1>Place Your Order</h1>
+    
+   
+    <form>
+        <label for="coffee-type">Coffee Type:</label>
+        <select id="coffee-type" name="coffee-type">
+            <option value="espresso">Espresso</option>
+            <option value="cappuccino">Cappuccino</option>
+            <option value="latte">Latte</option>
+        </select>
+        <br><br>
+        <label for="quantity">Quantity:</label>
+        <input type="number" id="quantity" name="quantity" min="1" value="1">
+        <br><br>
+        <input type="submit" value="Place Order">
+    </form>
+    <img src="image.png" alt="Coffee">
+    <div class="thank">
+    
+    <h2>Thank you for your order!</h2>
+    <p>We appreciate your business and look forward to serving you.</p>     
+    </div>
+</body>
+</html>
