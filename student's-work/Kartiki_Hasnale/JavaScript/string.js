@@ -37,7 +37,6 @@ let sta1 = "Welcome Sarthak Zalte!, how are you"
 //console.log(sta1.includes("how"))
 let sa = "madam"
 let row3 = ""
-
 for (let i = sa.length - 1; i >= 0; i--) {
     row3 = row3 + sa[i]
 }
