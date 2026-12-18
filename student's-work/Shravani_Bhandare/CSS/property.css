@@ -1,0 +1,60 @@
+
+body {
+    font-family: Arial;
+    background-color: lightgray;
+}
+
+header {
+    background-color: lightgray;
+    color: navy;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: goldenrod;
+    margin: 10px;
+}
+
+main {
+    background-color: white;
+    padding: 15px;
+}
+
+h2 {
+    color: navy;
+}
+
+img {
+    border: 2px solid gray;
+}
+
+table {
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: lightblue;
+}
+
+input, select, textarea {
+    padding: 5px;
+}
+
+aside {
+    background-color: lightblue;
+    padding: 10px;
+}
+
+footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}

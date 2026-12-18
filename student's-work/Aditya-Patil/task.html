@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cafe Website</title>
+</head>
+<body>
+    <id="top">
+        <h1>Aditya patil cafe</h1>
+        <p>you will get a cold coffie , hot coffie ,maggi,burger!</p>
+
+        <nav>
+            <a href="#home">Home</a> |
+            <a href="#menu">Menu</a> |
+            <a href="#about">About</a> |
+            <a href="#hours">Hours</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+
+         <section id="home">
+
+            <h2>Welcome to Our Cafe and Enjoy <p>
+                Welcome to Aditya Patil cafe
+                Enjoy delicious food and freshly brewed coffee
+                with your friends and family.
+            </p>
+
+            <img src="https://placehold.co/600x300?text=Our+Cafe"
+                 alt="Cafe interior" width="500">
+
+        </section>
+
+        <hr>
+
+        <!-- MENU SECTION -->
+        <section id="menu">
+
+            <h2>Our Menu</h2>
+
+            <table border="1" cellpadding="10">
+
+                <tr>
+                    <th>Item</th>
+                    <th>Description</th>
+                    <th>Price</th>
+                </tr>
+
+                <tr>
+                    <td>Tea</td>
+                    <td>Fresh Indian Tea</td>
+                    <td>₹50</td>
+                </tr>
+
+                <tr>
+                    <td>Coffee</td>
+                    <td>Hot Fresh Coffee</td>
+                    <td>₹100</td>
+                </tr>
+
+                <tr>
+                    <td>Cold Coffee</td>
+                    <td>Chilled Coffee</td>
+                    <td>₹150</td>
+                </tr>
+
+                <tr>
+                    <td>Pizza</td>
+                    <td>Cheese Pizza</td>
+                    <td>₹200</td>
+                </tr>
+
+                <tr>
+                    <td>Burger</td>
+                    <td>Veg Burger</td>
+                    <td>₹120</td>
+                </tr>
+
+                <tr>
+                    <td>Sandwich</td>
+                    <td>Veg Sandwich</td>
+                    <td>₹100</td>
+                </tr>
+
+                <tr>
+                    <td>French Fries</td>
+                    <td>Crispy Potato Fries</td>
+                    <td>₹90</td>
+                </tr>
+
+                <tr>
+                    <td>Brownie</td>
+                    <td>Chocolate Brownie</td>
+                    <td>₹80</td>
+                </tr>
+
+            </table>
+
+            <h3>Today's Specials</h3>
+
+            <ol>
+                <li>Cold Coffee</li>
+                <li>Cheese Pizza</li>
+                <li>Chocolate Brownie</li>
+                <li>Veg Burger</li>
+            </ol>
+
+        </section>
+
+        <hr>
+
+        <!-- ABOUT SECTION -->
+        <section id="about">
+
+            <h2>About Us</h2>
+
+            <article>
+
+                <p>
+                    Our cafe provides <b>fresh food and quality coffee</b>
+                    to our customers. We always focus on good service.
+                </p>
+
+                <p>
+                    We provide a comfortable place to enjoy
+                    <i>special moments</i> with friends and family.
+                </p>
+
+            </article>
+
+            <figure>
+
+                <img src="https://placehold.co/500x300?text=Cafe+Interior"
+                     alt="Inside view of cafe" width="400">
+
+                <figcaption>
+                    Beautiful and comfortable cafe interior.
+                </figcaption>
+
+            </figure>
+
+        </section>
+
+        <hr>
+
+        <!-- HOURS SECTION -->
+        <section id="hours">
+
+            <h2>Opening Hours</h2>
+
+            <table border="1" cellpadding="10">
+
+                <tr>
+                    <th>Day</th>
+                    <th>Opening Time</th>
+                    <th>Closing Time</th>
+                </tr>
+
+                <tr>
+                    <td>Monday</td>
+                    <td>9 AM</td>
+                    <td>9 PM</td>
+                </tr>
+
+                <tr>
+                    <td>Tuesday</td>
+                    <td>9 AM</td>
+                    <td>9 PM</td>
+                </tr>
+
+                <tr>
+                    <td>Wednesday</td>
+                    <td>9 AM</td>
+                    <td>9 PM</td>
+                </tr>
+
+                <tr>
+                    <td>Thursday</td>
+                    <td>9 AM</td>
+                    <td>9 PM</td>
+                </tr>
+
+                <tr>
+                    <td>Friday</td>
+                    <td>9 AM</td>
+                    <td>10 PM</td>
+                </tr>
+
+                <tr>
+                    <td>Saturday</td>
+                    <td>10 AM</td>
+                    <td>10 PM</td>
+                </tr>
+
+                <tr>
+                    <td>Sunday</td>
+                    <td>10 AM</td>
+                    <td>8 PM</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        <hr>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact">
+
+            <h2>Contact Us</h2>
+
+            <h3>Book Your Table</h3>
+
+            <form action="/submit.html" method="post">
+
+                <label for="name">Name:</label>
+                <input type="text" name="name" id="name">
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" name="email" id="email">
+                <br><br>
+
+                <label for="phone">Phone:</label>
+                <input type="tel" name="phone" id="phone">
+                <br><br>
+
+                <label for="date">Reservation Date:</label>
+                <input type="date" name="date" id="date">
+                <br><br>
+
+                <label for="guests">Number of Guests:</label>
+
+                <select name="guests" id="guests">
+                    <option value="1">1 Guest</option>
+                    <option value="2">2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="5">5 Guests</option>
+                    <option value="6">6 Guests</option>
+                </select>
+
+                <br><br>
+
+                <label>Seating Preference:</label>
+                <br>
+
+                <input type="radio" name="seating" id="indoor" value="indoor">
+                <label for="indoor">Indoor</label>
+
+                <input type="radio" name="seating" id="outdoor" value="outdoor">
+                <label for="outdoor">Outdoor</label>
+
+                <br><br>
+
+                <label for="requests">Special Requests:</label>
+                <br>
+
+                <textarea name="requests" id="requests"
+                          rows="5" cols="30"></textarea>
+
+                <br><br>
+
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>Visit Our Cafe</h2>
+
+        <address>
+            Cozy Corner Cafe,<br>
+            College Road, Nashik, Maharashtra, India.<br>
+            Phone: +91 9876543210<br>
+            Email: cozycorner@example.com
+        </address>
+
+        <h3>Follow Us</h3>
+
+        <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+        <br>
+
+        <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+        <br>
+
+        <a href="https://www.youtube.com/" target="_blank">YouTube</a>
+
+        <p>Copyright &copy; 2026 Cozy Corner Cafe</p>
+
+        <a href="#top">Back to Top</a>
+
+    </footer>
+
+
+    
+</body>
+</html>

@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineMagic - Movie Ticket Booking</title>
+</head>
+<body>
+    <header>
+        <h1> CineMagic Cinema</h1>
+        <nav>
+            <a href="#now-showing">Now Showing</a> |
+            <a href="#coming-soon">Coming Soon</a> |
+            
+            <a href="#showtimes">Showtimes</a> |
+            <a href="#offers">Offers</a> |
+            <a href="#booking">Book Tickets</a>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <section id="now-showing">
+            <h2>Now Showing</h2>
+
+            <article>
+                <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=300"
+                     alt="Movie cinema scene" width="200">
+                <h3>Inception</h3>
+                <p>Genre: Sci-Fi / Thriller</p>
+                <p>Language: English</p>
+                <p>Duration: 2h 28m</p>
+            </article>
+
+            <hr>
+
+            <article>
+                <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=300"
+                     alt="Cinema theatre" width="200">
+                <h3>Interstellar</h3>
+                <p>Genre: Sci-Fi / Adventure</p>
+                <p>Language: English</p>
+                <p>Duration: 2h 49m</p>
+            </article>
+
+            <hr>
+
+            <article>
+                <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=300"
+                     alt="Movie projector" width="200">
+                <h3>Avatar</h3>
+                <p>Genre: Action / Fantasy</p>
+                <p>Language: English</p>
+                <p>Duration: 2h 42m</p>
+            </article>
+
+            <hr>
+
+            <article>
+                <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=300"
+                     alt="Movie screen" width="200">
+                <h3>Joker</h3>
+                <p>Genre: Drama / Thriller</p>
+                <p>Language: English</p>
+                <p>Duration: 2h 02m</p>
+            </article>
+
+        </section>
+
+        <hr>
+
+        <section id="trailer">
+            <h2>Featured Movie Trailer</h2>
+
+            <video width="400" controls poster="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600">
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4"
+                        type="video/mp4">
+                Your browser does not support video.
+            </video>
+        </section>
+
+        <hr>
+
+        <section id="coming-soon">
+            <h2>Coming Soon</h2>
+
+            <ol>
+                <li>Avengers: Secret Wars -
+                    <time datetime="2027-05-01">1 May 2027</time>
+                </li>
+
+                <li>Frozen 3 -
+                    <time datetime="2027-11-01">1 November 2027</time>
+                </li>
+
+                <li>Spider-Man 4 -
+                    <time datetime="2027-07-01">1 July 2027</time>
+                </li>
+
+                <li>Toy Story 5 -
+                    <time datetime="2027-06-01">1 June 2027</time>
+                </li>
+
+                <li>Avatar 4 -
+                    <time datetime="2029-12-01">1 December 2029</time>
+                </li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <section id="showtimes">
+            <h2>Movie Showtimes</h2>
+
+            <table border="1" cellpadding="8">
+                <caption>Today's Movie Schedule</caption>
+
+                <tr>
+                    <th>Movie</th>
+                    <th>Screen</th>
+                    <th>10 AM</th>
+                    <th>1 PM</th>
+                    <th>4 PM</th>
+                    <th>7 PM</th>
+                    <th>10 PM</th>
+                </tr>
+
+                <tr>
+                    <td>Inception</td>
+                    <td>1</td>
+                    <td>Available</td>
+                    <td>Available</td>
+                    <td>Booked</td>
+                    <td>Available</td>
+                    <td>Available</td>
+                </tr>
+
+                <tr>
+                    <td>Interstellar</td>
+                    <td>2</td>
+                    <td>Available</td>
+                    <td>Booked</td>
+                    <td>Available</td>
+                    <td>Available</td>
+                    <td>Booked</td>
+                </tr>
+
+                <tr>
+                    <td>Avatar</td>
+                    <td>3</td>
+                    <td>Booked</td>
+                    <td>Available</td>
+                    <td>Available</td>
+                    <td>Available</td>
+                    <td>Available</td>
+                </tr>
+
+                <tr>
+                    <td>Joker</td>
+                    <td>4</td>
+                    <td>Available</td>
+                    <td>Available</td>
+                    <td>Available</td>
+                    <td>Booked</td>
+                    <td>Available</td>
+                </tr>
+            </table>
+        </section>
+
+        <hr>
+
+        <section id="offers">
+            <h2>Ticket Prices</h2>
+
+            <table border="1" cellpadding="8">
+                <caption>Ticket Price List</caption>
+
+                <tr>
+                    <th colspan="3">CineMagic Ticket Pricing</th>
+                </tr>
+
+                <tr>
+                    <th>Seat Type</th>
+                    <th>Price</th>
+                    <th>Benefits</th>
+                </tr>
+
+                <tr>
+                    <td>Silver</td>
+                    <td>₹150</td>
+                    <td>Regular Seating</td>
+                </tr>
+
+                <tr>
+                    <td>Gold</td>
+                    <td>₹250</td>
+                    <td>Premium Seating</td>
+                </tr>
+
+                <tr>
+                    <td>Platinum</td>
+                    <td>₹400</td>
+                    <td>Luxury Seating</td>
+                </tr>
+            </table>
+
+            <p><strong>Special Offer:</strong> Get 10% off on your first booking!</p>
+        </section>
+
+        <hr>
+
+        <section id="booking">
+            <h2>Book Your Tickets</h2>
+
+            <form action="#" method="get">
+
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                <br><br>
+
+                <label for="mobile">Mobile:</label>
+                <input type="tel" id="mobile" name="mobile"
+                       pattern="[0-9]{10}" required>
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <br><br>
+
+                <label for="movie">Select Movie:</label>
+                <select id="movie" name="movie" required>
+                    <option value="">Select Movie</option>
+                    <optgroup label="Now Showing">
+                        <option>Inception</option>
+                        <option>Interstellar</option>
+                        <option>Avatar</option>
+                        <option>Joker</option>
+                    </optgroup>
+                </select>
+                <br><br>
+
+                <label for="date">Show Date:</label>
+                <input type="date" id="date" name="date" required>
+                <br><br>
+
+                <label for="time">Show Time:</label>
+                <input type="time" id="time" name="time" required>
+                <br><br>
+
+                <label for="tickets">Number of Tickets:</label>
+                <input type="number" id="tickets" name="tickets"
+                       min="1" max="10" required>
+                <br><br>
+
+                <p>Choose Seat Type:</p>
+
+                <input type="radio" id="silver" name="seat" value="Silver" required>
+                <label for="silver">Silver</label>
+
+                <input type="radio" id="gold" name="seat" value="Gold">
+                <label for="gold">Gold</label>
+
+                <input type="radio" id="platinum" name="seat" value="Platinum">
+                <label for="platinum">Platinum</label>
+
+                <br><br>
+
+                <p>Select Snacks:</p>
+
+                <input type="checkbox" id="popcorn" name="snacks" value="Popcorn">
+                <label for="popcorn">Popcorn</label>
+
+                <input type="checkbox" id="drink" name="snacks" value="Cold Drink">
+                <label for="drink">Cold Drink</label>
+
+                <input type="checkbox" id="nachos" name="snacks" value="Nachos">
+                <label for="nachos">Nachos</label>
+
+                <br><br>
+
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">I agree to Terms and Conditions</label>
+
+                <br><br>
+
+                <button type="submit">Book Now</button>
+                <button type="reset">Reset</button>
+
+            </form>
+        </section>
+
+        <hr>
+
+        <section id="reviews">
+            <h2>Audience Reviews</h2>
+
+            <blockquote>
+                "Amazing movie experience! The sound quality was excellent."
+                <cite>Rahul Sharma</cite>
+            </blockquote>
+
+            <blockquote>
+                "Easy online booking and comfortable seats."
+                <cite>Priya Patil</cite>
+            </blockquote>
+
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+
+        <h2>CineMagic Cinema</h2>
+
+        <address>
+            College Road, Nashik, Maharashtra, India.<br>
+            Mobile: +91 9876543210<br>
+            Email: support@cinemagic.com
+        </address>
+
+        <p>
+            <a href="#terms">Terms & Conditions</a> |
+            <a href="#privacy">Privacy Policy</a> |
+            <a href="#refund">Refund Policy</a>
+        </p>
+
+        <small>Copyright &copy; 2026 CineMagic. All Rights Reserved.</small>
+
+        <p>Enjoy your movie experience!<sup>TM</sup></p>
+
+    </footer>
+
+</body>
+</html>
