@@ -65,8 +65,18 @@ Browse the [JavaScript lesson files](common/javaScript):
 
 | Student | Work |
 | --- | --- |
+| Aarti Shinde | [Student work](student%27s-work/Aarti_shinde) |
+| Aditi Surwade | [Student work](student%27s-work/Aditi-Surwade) |
+| Aditya Patil | [Student work](student%27s-work/Aditya-Patil) |
+| Ankita Sarode | [Student work](student%27s-work/Ankita-sarode) |
+| Ishita Patil | [Student work](student%27s-work/Ishita-patil) |
+| Kalyani Ahire | [Student work](student%27s-work/Kalyani-Ahire) |
+| Kartiki Hasnale | [Student work](student%27s-work/Kartiki_Hasnale) |
 | Sarthak Zalte | [HTML practice](student%27s-work/sarthak-zalte/html) · [JavaScript practice](student%27s-work/sarthak-zalte/javascript) |
+| Shravani Bhandare | [Student work](student%27s-work/Shravani_Bhandare) |
 | Siddhi Sangle | [CSS projects](student%27s-work/Siddhi-Sangle/CSS) · [JavaScript projects](student%27s-work/Siddhi-Sangle/js) |
+| Srushti Pawar | [Student work](student%27s-work/Srushti-pawar) |
+| Tanvi Chavan | [Student work](student%27s-work/Tanvi-chavan) |
 
 ## Getting started
 
