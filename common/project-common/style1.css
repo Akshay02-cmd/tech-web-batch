@@ -1,0 +1,109 @@
+*{
+    box-sizing: border-box;
+}
+
+html{
+    background-color: #dfe7ee;
+    font-family: 'Source Serif 4', serif;
+    border: 1px solid black;
+}
+
+#page{
+    max-width: 640px;
+    border: 3px solid black;
+    background-color: #ffffff;
+    margin: 0 auto;
+    padding: 46px 36px;
+}
+
+header p{
+    color:#1b7f79;
+    font-size: 1.1rem;
+    font-style: italic;
+}
+
+header h2{
+    font-size: 2.6rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.aboutme h3{
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.aboutme p{
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+section{
+    border-top: 1px solid black;
+}
+
+.skills{
+    min-height: 100px;
+}
+
+.skills h3{
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+
+span{
+    background-color: #f2a900;
+    font-size: 1.2rem;
+    padding: 4px 12px ;
+    border-radius: 7px;
+    gap: 40px;
+    margin-right: 19px;
+}
+
+.project{
+    font-size: 1.4rem;
+    font-weight: 600px;
+}
+
+.pr1{
+    background-color: #eef3f7;
+    border: 2px solid #14213d;
+    border-left-width: 10px;
+    border-left-color: #1b7f79;
+    padding: 16px 20px;
+    margin-bottom: 14px; 
+    font-size: 1.1rem;
+    line-height: 1.15;
+}
+.features{
+    border-left-color: #f2a900;
+}
+
+footer{
+    border-top: 1px solid black;
+    padding-top: 20px;
+    margin-top: 20px;
+    font-size: 1.1rem;
+}
+
+footer h2{
+    fotn-size: 1.4rem;
+    font-weight: 600;
+}
+
+footer .email{
+    padding-left: 16px;
+}
+
+.email a{
+    color: #1b7f79;
+    font-weight: 600;
+}
+
+.fmsg{
+    font-size: 0.9rem;
+    font-style: italic;
+    color: #1b7f79;
+    text-align: center;
+}

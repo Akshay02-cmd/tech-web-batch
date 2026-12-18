@@ -1,0 +1,56 @@
+Here are **21 JavaScript practice problems** covering the topics taught so far: variables, data types, operators, conditionals, loops, functions, and strings.
+
+The problems progress from easy to moderate. Students should solve them using JavaScript without relying on AI or copying solutions.
+
+# **JavaScript Practice Assignment – 21 Problems**
+
+Easy: 7
+
+Easy–Moderate: 7
+
+Moderate: 7
+
+Topics covered: Fundamentals, operators, conditions, loops, functions and strings.
+
+## **Level 1 – Easy**
+
+Problems 1–7
+
+| No. | Problem                    | Expected task                                                  |
+| --- | -------------------------- | -------------------------------------------------------------- |
+| 1   | Even or Odd                | Take a number and determine whether it is even or odd.         |
+| 2   | Positive, Negative or Zero | Identify whether a number is positive, negative or zero.       |
+| 3   | Largest of Three Numbers   | Accept three numbers and print the largest.                    |
+| 4   | Voting Eligibility         | Check whether a person is eligible to vote (age 18 or above).  |
+| 5   | Multiplication Table       | Print the multiplication table of a given number from 1 to 10. |
+| 6   | Sum of Natural Numbers     | Calculate the sum of numbers from 1 to N.                      |
+| 7   | Temperature Converter      | Convert Celsius into Fahrenheit.                               |
+
+## **Level 2 – Easy to Moderate**
+
+Problems 8–14
+
+| No. | Problem              | Expected task                                               |
+| --- | -------------------- | ----------------------------------------------------------- |
+| 8   | Grade Calculator     | Accept marks and assign grades using conditions.            |
+| 9   | Leap Year Checker    | Determine whether a given year is a leap year.              |
+| 10  | Factorial Calculator | Calculate the factorial of a given number.                  |
+| 11  | Reverse a Number     | Reverse the digits of a given integer.                      |
+| 12  | Count Digits         | Count the total number of digits in a number.               |
+| 13  | Vowel Counter        | Count the vowels in a given string.                         |
+| 14  | Palindrome String    | Check whether a string reads the same forward and backward. |
+
+## **Level 3 – Moderate**
+
+Problems 15–21
+
+| No. | Problem               | Expected task                                                         |
+| --- | --------------------- | --------------------------------------------------------------------- |
+| 15  | Prime Number Checker  | Determine whether a given number is prime.                            |
+| 16  | Fibonacci Series      | Print the first N terms of the Fibonacci series.                      |
+| 17  | Armstrong Number      | Check whether a number is an Armstrong number.                        |
+| 18  | Character Frequency   | Count how many times a particular character appears in a string.      |
+| 19  | Word Counter          | Count the number of words in a sentence.                              |
+| 20  | Second Largest Number | Find the second-largest among three distinct numbers without sorting. |
+| 21  | Simple Calculator     | Create a calculator using functions and a `switch` statement.         |
+
