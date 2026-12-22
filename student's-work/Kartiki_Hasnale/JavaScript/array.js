@@ -139,12 +139,12 @@ console.log(common)
 
 let arr4 = [10, 1, 1, 45, 90, 6, 7, 6]
 
-for (let i =0; i<arr4.length;i++){
-    for(let j=0;j<arr4.length-1-i;j++){
-        if(arr4[j]>arr4[j+1]){
-            let temp=arr4[j]
-            arr4[j]=arr4[j+1]
-            arr4[j+1]=temp
+for (let i = 0; i < arr4.length; i++) {
+    for (let j = 0; j < arr4.length - 1 - i; j++) {
+        if (arr4[j] > arr4[j + 1]) {
+            let temp = arr4[j]
+            arr4[j] = arr4[j + 1]
+            arr4[j + 1] = temp
         }
     }
 }
