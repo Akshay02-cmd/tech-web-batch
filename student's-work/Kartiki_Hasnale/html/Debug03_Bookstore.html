@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>PageTurner Bookstore </title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<header>
+  <img src="https://placehold.co/" alt="PageTurner logo">
+  <h1>PageTurner</h1>
+  <nav>
+    <a href="#home">Home</a> |
+    <a href="#categories">Categories</a> |
+    <a href="#bestsellers">Bestsellers</a> |
+    <a href="#offers">Offers</a> |
+    <a href="#contact">Contact</a>
+  </nav>
+  <form>
+    <input type="text" name="q" placeholder="Search books">
+    <input type="button" value="Search">
+  </form>
+</header>
+
+<main>
+<section id="home">
+  <h2>Featured Book</h2>
+  <img src="https://placehold.co/200x300" alt="Cover of Wings of Fire">
+  <h3>Wings of Fire</h3>
+  <p>Author: A.P.J. Abdul Kalam | Price: Rs. 250</p>
+  <p>The autobiography of India's missile man.</p>
+  <p>A story of hope and hard work.</p>
+  <a href="#">Buy Now</a>  
+</section>
+
+<section id="bestsellers">
+
+  <h2>Bestsellers</h2>
+  <table border="1">
+    <thead>
+      <tr><th>Rank</th><th>Title</th><th>Author</th><th>Price</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>1</td><td>Wings of Fire</td><td>Kalam</td><td>250</td></tr>
+      <tr><td>2</td><td>Ikigai</td><td>Garcia</td><td>299</td></tr>
+      <tr><td>3</td><td>Atomic Habits</td><td>Clear</td><td>399</td></tr>
+    </tbody>
+    <tfoot>
+      <tr><td colspan="4">Prices include tax</td></tr>
+    </tfoot>
+  </table>
+</section>
+
+<section id="categories">
+  <h2>Categories</h2>
+  <ul>
+    <li>Fiction
+      <ul>
+        <li>Mystery</li>
+        <li>Romance</li>
+        <li>Sci-Fi</li>
+      </ul>
+    </li>
+    <li>Non-Fiction
+      <ul>
+        <li>Biography</li>
+        <li>Self-help</li>
+      </ul>
+    </li>
+  </ul>
+</section>
+
+<section id="offers">
+  <h2>Reviews</h2>
+  <blockquote>Loved every page! <cite>Anita</cite></blockquote>
+  <blockquote>Great price. <cite>Rahul</cite></blockquote>
+  <p>Special offer: <del>Rs. 399</del> <ins>Rs. 299</ins></p>
+</section>
+
+<section id="contact">
+  <h2>Order Form</h2>
+  <form action="/order" method="post">
+    <label>Name: <input type="text" name="name"></label><br>
+    <label>Email: <input type="email" name="email"></label><br>
+    <label>Address:</label><br>
+    <textarea name="address" rows="3" cols="30"></textarea><br>
+    <label>Book: <input type="text" name="book" id="book"></label>
+    <select name="book">
+      <option value="1">Wings of Fire</option>
+      <option value="2">Ikigai</option>
+    </select><br>
+    <label>Quantity: <input type="number" name="qty" min="1" max="5"></label><br>
+    <label>Payment:</label>
+    <input type="radio" name="pay" value="cod" checked> COD
+    <input type="radio" name="pay" value="upi" > UPI<br>
+    <input type="checkbox" name="gift"> Gift wrap<br>
+    <input type="submit" value="Place Order">
+    <input type="reset" value="Reset">
+    </form>
+</section>
+
+<aside>
+  <h3>New Arrivals</h3>
+  <ul><li>Deep Work</li><li>Educated</li></ul>
+  <h3>Author Spotlight</h3>
+  <p>Chetan Bhagat writes about youth.</p>
+</aside>
+</main>
+
+<footer>
+  <address>Email: help@pageturner.com | Phone: 98000 11111</address>
+  <p><a href="#shipping policy">Shipping Policy</a> | <a href="#returns">Returns</a> | <a href="#faq">FAQ</a></p>
+  <p>&copy; 2026 PageTurner</p>
+</footer>
+</body>
+</html>

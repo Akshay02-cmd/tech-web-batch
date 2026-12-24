@@ -1,0 +1,88 @@
+
+
+body {
+    background-color: lightblue;
+    font-family:'Times New Roman', Times, serif;
+    margin: 0;
+}
+
+
+header {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header img {
+    width: 70px;
+    height: 70px;
+}
+
+nav {
+    background-color: darkblue;
+    padding: 10px;
+}
+
+
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+}
+
+h2 {
+    color: navy;
+}
+
+h3 {
+    color: blue;
+}
+
+
+img {
+    width: 100px;
+    height: 100px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: navy;
+    color: white;
+}
+
+td, th {
+    padding: 10px;
+    text-align: center;
+}
+
+a {
+    color: blue;
+}
+
+nav a {
+    color: white;
+}
+
+
+
+details {
+    background-color: lightgray;
+    padding: 10px;
+    margin: 10px;
+}
+
+footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: yellow;
+}

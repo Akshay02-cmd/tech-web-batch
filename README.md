@@ -4,7 +4,7 @@
 
 ### Learn web development. Build together. Share your progress.
 
-**[HTML](#html-lessons)** · **[CSS](#css-lessons)** · **[JavaScript](#javascript-lessons)** · **[Projects](#shared-projects)** · **[Contribute](#how-to-contribute)**
+**[HTML](#html-lessons)** · **[CSS](#css-lessons)** · **[JavaScript](#javascript-lessons)** · **[Projects](#shared-projects)** · **[Contribute](#how-to-contribute)** · **[Contributors](#contributors)**
 
 </div>
 
@@ -65,8 +65,18 @@ Browse the [JavaScript lesson files](common/javaScript):
 
 | Student | Work |
 | --- | --- |
+| Aarti Shinde | [Student work](student%27s-work/Aarti_shinde) |
+| Aditi Surwade | [Student work](student%27s-work/Aditi-Surwade) |
+| Aditya Patil | [Student work](student%27s-work/Aditya-Patil) |
+| Ankita Sarode | [Student work](student%27s-work/Ankita-sarode) |
+| Ishita Patil | [Student work](student%27s-work/Ishita-patil) |
+| Kalyani Ahire | [Student work](student%27s-work/Kalyani-Ahire) |
+| Kartiki Hasnale | [Student work](student%27s-work/Kartiki_Hasnale) |
 | Sarthak Zalte | [HTML practice](student%27s-work/sarthak-zalte/html) · [JavaScript practice](student%27s-work/sarthak-zalte/javascript) |
+| Shravani Bhandare | [Student work](student%27s-work/Shravani_Bhandare) |
 | Siddhi Sangle | [CSS projects](student%27s-work/Siddhi-Sangle/CSS) · [JavaScript projects](student%27s-work/Siddhi-Sangle/js) |
+| Srushti Pawar | [Student work](student%27s-work/Srushti-pawar) |
+| Tanvi Chavan | [Student work](student%27s-work/Tanvi-chavan) |
 
 ## Getting started
 
@@ -88,3 +98,60 @@ These are static learning files; no package installation or build step is requir
 <div align="center">
   Made for learning, practicing, and building together.
 </div>
+
+## Contributors
+
+Ranked by commit contributions to this repository. Counts may change as people contribute.
+
+<table>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/Akshay02-cmd"><img src="https://github.com/Akshay02-cmd.png?size=96" width="64" height="64" style="border-radius:50%" alt="Akshay02-cmd profile photo"></a></td>
+      <td><strong>1. <a href="https://github.com/Akshay02-cmd">Akshay02-cmd</a></strong><br>41 commits</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/siddhisachinsangale10-glitch"><img src="https://github.com/siddhisachinsangale10-glitch.png?size=96" width="64" height="64" style="border-radius:50%" alt="siddhisachinsangale10-glitch profile photo"></a></td>
+      <td><strong>2. <a href="https://github.com/siddhisachinsangale10-glitch">siddhisachinsangale10-glitch</a></strong><br>11 commits</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/kartikihasnale99"><img src="https://github.com/kartikihasnale99.png?size=96" width="64" height="64" style="border-radius:50%" alt="kartikihasnale99 profile photo"></a></td>
+      <td><strong>3. <a href="https://github.com/kartikihasnale99">kartikihasnale99</a></strong><br>8 commits</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/ankitasarode69"><img src="https://github.com/ankitasarode69.png?size=96" width="64" height="64" style="border-radius:50%" alt="ankitasarode69 profile photo"></a></td>
+      <td><strong>4. <a href="https://github.com/ankitasarode69">ankitasarode69</a></strong><br>6 commits</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/SrushtiPawar123"><img src="https://github.com/SrushtiPawar123.png?size=96" width="64" height="64" style="border-radius:50%" alt="SrushtiPawar123 profile photo"></a></td>
+      <td><strong>5. <a href="https://github.com/SrushtiPawar123">SrushtiPawar123</a></strong><br>6 commits</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/patilishita2007-afk"><img src="https://github.com/patilishita2007-afk.png?size=96" width="64" height="64" style="border-radius:50%" alt="patilishita2007-afk profile photo"></a></td>
+      <td><strong>6. <a href="https://github.com/patilishita2007-afk">patilishita2007-afk</a></strong><br>5 commits</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/shravanibhandare31"><img src="https://github.com/shravanibhandare31.png?size=96" width="64" height="64" style="border-radius:50%" alt="shravanibhandare31 profile photo"></a></td>
+      <td><strong>7. <a href="https://github.com/shravanibhandare31">shravanibhandare31</a></strong><br>4 commits</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/adityapatil182006-netizen"><img src="https://github.com/adityapatil182006-netizen.png?size=96" width="64" height="64" style="border-radius:50%" alt="adityapatil182006-netizen profile photo"></a></td>
+      <td><strong>8. <a href="https://github.com/adityapatil182006-netizen">adityapatil182006-netizen</a></strong><br>2 commits</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/aditisurwade05"><img src="https://github.com/aditisurwade05.png?size=96" width="64" height="64" style="border-radius:50%" alt="aditisurwade05 profile photo"></a></td>
+      <td><strong>9. <a href="https://github.com/aditisurwade05">aditisurwade05</a></strong><br>2 commits</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/chavantanvi490-hash"><img src="https://github.com/chavantanvi490-hash.png?size=96" width="64" height="64" style="border-radius:50%" alt="chavantanvi490-hash profile photo"></a></td>
+      <td><strong>10. <a href="https://github.com/chavantanvi490-hash">chavantanvi490-hash</a></strong><br>2 commits</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/aartishinde2026-bot"><img src="https://github.com/aartishinde2026-bot.png?size=96" width="64" height="64" style="border-radius:50%" alt="aartishinde2026-bot profile photo"></a></td>
+      <td><strong>11. <a href="https://github.com/aartishinde2026-bot">aartishinde2026-bot</a></strong><br>1 commit</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/kalyaniahire20005-sys"><img src="https://github.com/kalyaniahire20005-sys.png?size=96" width="64" height="64" style="border-radius:50%" alt="kalyaniahire20005-sys profile photo"></a></td>
+      <td><strong>12. <a href="https://github.com/kalyaniahire20005-sys">kalyaniahire20005-sys</a></strong><br>1 commit</td>
+    </tr>
+  </tbody>
+</table>
