@@ -1,0 +1,30 @@
+
+body {
+    background-color: #fff2e6;
+    font-family: Georgia;
+    text-align: center;
+    margin: 20px;
+}
+
+h1 {
+    background-color: brown;
+    color: rgb(238, 235, 235);
+    padding: 20px;
+}
+
+h2 {
+    color: brown;
+}
+
+h3 {
+    color: brown(255, 0, 0, 0.334);
+}
+
+p {
+    font-size: 17px;
+    padding: 5px;
+}
+
+hr {
+    border: 2px dashed brown;
+}
