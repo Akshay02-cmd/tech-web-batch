@@ -9,13 +9,20 @@
     <h1 id="heading">Hello Nashik</h1>
     <button id="btn">Click Me</button>
 
+    <!-- <script>
+          alert(" PLease enter your name");
+          const name=prompt("Name:");
+          console.log("name");
+          confirm(`${name} is your name ??`);
+    </script> -->
+
     <script>
-    const H1=document.getElementById("heading");
-    const B1=document.getElementById("btn");
-    B1.addEventListener("click",function(){
-        H1.textContent="Welcome to Nashik";
-        H1.style.color="Pink";
-     });
+        const a = prompt("Enter your First Number: ");
+        console.log(a);
+        const b= prompt("Enter your Second Number :");
+        console.log(b);
+        confirm(Number(a) + Number(b));
+
     </script>
     
 </body>
