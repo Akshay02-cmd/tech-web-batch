@@ -1,13 +1,13 @@
 // const container=document.getElementById("container");
-// // console.log(container.innerHTML)
-// // container.innerHTML="<h1>hi everyone</h1>"
-// //  console.log(container.outerHTML)
-// // console.log(container.innerText)
+// console.log(container.innerHTML)
+// container.innerHTML="<h1>hi everyone</h1>"
+//  console.log(container.outerHTML)
+// console.log(container.innerText)
 
 
-// // const heading=document.getElementById("heading");
-// // console.log(heading.textContent)
-// // heading.textContent="My name is Siddhi";
+// const heading=document.getElementById("heading");
+// console.log(heading.textContent)
+// heading.textContent="My name is Siddhi";
 
 // const containeClass=document.getElementsByClassName("container")
 // console.log(containeClass);
