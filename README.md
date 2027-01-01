@@ -2,62 +2,95 @@
 
 # Tech Web Batch
 
-### A shared space for daily web-development learning and student work
+### Learn web development. Build together. Share your progress.
 
-Students can explore shared lessons, practice what they learn, and upload completed tasks to their own folders.
-
-[Lessons](#lessons) · [Student work](#student-work) · [Contributors](#contributors) · [How to contribute](#how-to-contribute)
+**[HTML](#html-lessons)** · **[CSS](#css-lessons)** · **[JavaScript](#javascript-lessons)** · **[Projects](#shared-projects)** · **[Contribute](#how-to-contribute)** · **[Contributors](#contributors)**
 
 </div>
 
-## About
+## Welcome
 
-This repository brings together learning materials and hands-on work from the Tech Web Batch. Shared HTML lessons live in `common/html`, while each student's projects are collected in their own folder under `student's-work`.
+Tech Web Batch is a shared learning workspace for web development. Browse the class materials, practice with the examples, and share your projects in the student work area.
 
-## Lessons
+## Repository guide
 
-| Lesson | Topics and examples |
+| Area | What's inside |
 | --- | --- |
-| [Day 1](common/html/Day1.html) | HTML document structure, headings, paragraphs, text formatting, and basic elements |
-| [Day 2](common/html/Day2.html) | Semantic elements, links, lists, media, tables, forms, and embedded content |
+| [`common/html`](common/html) | HTML lessons, forms, and table exercises |
+| [`common/css`](common/css) | CSS examples covering styling fundamentals |
+| [`common/javaScript`](common/javaScript) | JavaScript examples, exercises, and daily lessons |
+| [`common/project-common`](common/project-common) | Shared profile-page project |
+| [`student's-work`](student%27s-work) | Student projects and practice exercises |
 
-## Student work
+## HTML lessons
 
-<details>
-<summary>Browse student projects</summary>
+| Material | Topics |
+| --- | --- |
+| [Day 1](common/html/Day1.html) | Document structure, headings, paragraphs, and text formatting |
+| [Day 2](common/html/Day2.html) | Semantic elements, links, lists, media, tables, and forms |
+| [Day 3 form](common/html/day3.form.html) | Forms and user input |
+| [Day 3 table](common/html/day3.table.html) | Tables and data layout |
+| [Day 3 table 2](common/html/day3.table2.html) | Additional table practice |
+
+## CSS lessons
+
+| Material | Topics |
+| --- | --- |
+| [Types of CSS](common/css/1.types%20of%20css%20use/index.html) | Ways to apply CSS |
+| [Selectors](common/css/2.selectors/index.html) | CSS selectors |
+| [Colors](common/css/3.colors/index.html) | CSS colors |
+| [Unit sizes](common/css/4.%20unitSize/index.html) | CSS sizing units |
+| [Box model](common/css/5.%20box%20model/index.html) | The CSS box model |
+| [Typography](common/css/6.typography/index.html) | Text styling |
+
+## JavaScript lessons
+
+Browse the [JavaScript lesson files](common/javaScript):
+
+| Material | Topics |
+| --- | --- |
+| [Day 1](common/javaScript/day1.js) · [Day 1.1](common/javaScript/day1.1.js) | JavaScript fundamentals |
+| [Day 2](common/javaScript/day2.js) · [Operators](common/javaScript/day2_oprator.js) | Expressions and operators |
+| [Control flow](common/javaScript/day2_control.js) · [Loops](common/javaScript/day2_loop.js) | Conditions and iteration |
+| [Day 3](common/javaScript/day3_function.js) | Functions |
+| [Day 4](common/javaScript/day4_string.js) | Strings |
+| [Day 5](common/javaScript/day5_array.js) | Arrays |
+| [Loop task](common/javaScript/loop_task.txt) | Practice exercise |
+
+## Shared projects
+
+- [Personal profile page project](common/project-common/index.html) — shared HTML and CSS starter files.
+
+## Student projects
 
 | Student | Work |
 | --- | --- |
-| [Aditya Patil](student%27s-work/Aditya-Patil/gallery.html) | [Gallery](student%27s-work/Aditya-Patil/gallery.html) |
-| [Ankita Sarode](student%27s-work/Ankita-sarode/photo.html) | [Photo page](student%27s-work/Ankita-sarode/photo.html) |
-| [Kartiki Hasnale](student%27s-work/Kartiki_Hasnale/Cats%20Gallery.html) | [Cats gallery](student%27s-work/Kartiki_Hasnale/Cats%20Gallery.html) |
-| [Siddhi Sangle](student%27s-work/Siddhi-Sangle/Siddhi_Sangle.html) | [Project](student%27s-work/Siddhi-Sangle/Siddhi_Sangle.html) · [Day 3 task 1](student%27s-work/Siddhi-Sangle/day3_task1.html) · [Day 3 task 2](student%27s-work/Siddhi-Sangle/day3_task2.html) |
-| [Srushti Pawar](student%27s-work/Srushti-pawar/gallery.html) | [Gallery](student%27s-work/Srushti-pawar/gallery.html) |
-| [Tanvi Chavan](student%27s-work/Tanvi-chavan/day%201.html) | [Day 1 work](student%27s-work/Tanvi-chavan/day%201.html) |
+| Aarti Shinde | [Student work](student%27s-work/Aarti_shinde) |
+| Aditi Surwade | [Student work](student%27s-work/Aditi-Surwade) |
+| Aditya Patil | [Student work](student%27s-work/Aditya-Patil) |
+| Ankita Sarode | [Student work](student%27s-work/Ankita-sarode) |
+| Ishita Patil | [Student work](student%27s-work/Ishita-patil) |
+| Kalyani Ahire | [Student work](student%27s-work/Kalyani-Ahire) |
+| Kartiki Hasnale | [Student work](student%27s-work/Kartiki_Hasnale) |
+| Sarthak Zalte | [HTML practice](student%27s-work/sarthak-zalte/html) · [JavaScript practice](student%27s-work/sarthak-zalte/javascript) |
+| Shravani Bhandare | [Student work](student%27s-work/Shravani_Bhandare) |
+| Siddhi Sangle | [CSS projects](student%27s-work/Siddhi-Sangle/CSS) · [JavaScript projects](student%27s-work/Siddhi-Sangle/js) |
+| Srushti Pawar | [Student work](student%27s-work/Srushti-pawar) |
+| Tanvi Chavan | [Student work](student%27s-work/Tanvi-chavan) |
 
-</details>
+## Getting started
 
-## Contributors
+1. Choose a lesson or project from the sections above.
+2. Open the linked HTML file in a browser, or inspect the source and styles in a code editor.
+3. Add your own work to a folder under [`student's-work`](student%27s-work).
 
-Thanks to everyone who contributes lessons and daily practice. Select a profile photo or name to visit that contributor's GitHub profile. Contribution counts reflect commits recorded for this repository.
-
-<table>
-  <tr><td><a href="https://github.com/Akshay02-cmd"><img src="https://github.com/Akshay02-cmd.png?size=96" width="64" height="64" style="border-radius:50%" alt="Akshay02-cmd's profile photo"></a></td><td><strong><a href="https://github.com/Akshay02-cmd">Akshay02-cmd</a></strong> · Owner<br>17 contributions</td></tr>
-  <tr><td><a href="https://github.com/siddhisachinsangale10-glitch"><img src="https://github.com/siddhisachinsangale10-glitch.png?size=96" width="64" height="64" style="border-radius:50%" alt="Siddhi Sangle's profile photo"></a></td><td><strong><a href="https://github.com/siddhisachinsangale10-glitch">Siddhi Sangle</a></strong><br>4 contributions</td></tr>
-  <tr><td><a href="https://github.com/ankitasarode69"><img src="https://github.com/ankitasarode69.png?size=96" width="64" height="64" style="border-radius:50%" alt="Ankita Sarode's profile photo"></a></td><td><strong><a href="https://github.com/ankitasarode69">Ankita Sarode</a></strong><br>2 contributions</td></tr>
-  <tr><td><a href="https://github.com/SrushtiPawar123"><img src="https://github.com/SrushtiPawar123.png?size=96" width="64" height="64" style="border-radius:50%" alt="Srushti Pawar's profile photo"></a></td><td><strong><a href="https://github.com/SrushtiPawar123">Srushti Pawar</a></strong><br>2 contributions</td></tr>
-  <tr><td><a href="https://github.com/patilishita2007-afk"><img src="https://github.com/patilishita2007-afk.png?size=96" width="64" height="64" style="border-radius:50%" alt="Ishita Patil's profile photo"></a></td><td><strong><a href="https://github.com/patilishita2007-afk">Ishita Patil</a></strong><br>2 contributions</td></tr>
-  <tr><td><a href="https://github.com/chavantanvi490-hash"><img src="https://github.com/chavantanvi490-hash.png?size=96" width="64" height="64" style="border-radius:50%" alt="Tanvi Chavan's profile photo"></a></td><td><strong><a href="https://github.com/chavantanvi490-hash">Tanvi Chavan</a></strong><br>2 contributions</td></tr>
-  <tr><td><a href="https://github.com/adityapatil182006-netizen"><img src="https://github.com/adityapatil182006-netizen.png?size=96" width="64" height="64" style="border-radius:50%" alt="Aditya Patil's profile photo"></a></td><td><strong><a href="https://github.com/adityapatil182006-netizen">Aditya Patil</a></strong><br>1 contribution</td></tr>
-  <tr><td><a href="https://github.com/kartikihasnale99"><img src="https://github.com/kartikihasnale99.png?size=96" width="64" height="64" style="border-radius:50%" alt="Kartiki Hasnale's profile photo"></a></td><td><strong><a href="https://github.com/kartikihasnale99">Kartiki Hasnale</a></strong><br>1 contribution</td></tr>
-  <tr><td><a href="https://github.com/shravanibhandare31"><img src="https://github.com/shravanibhandare31.png?size=96" width="64" height="64" style="border-radius:50%" alt="Shravani Bhandare's profile photo"></a></td><td><strong><a href="https://github.com/shravanibhandare31">Shravani Bhandare</a></strong><br>1 contribution</td></tr>
-</table>
+These are static learning files; no package installation or build step is required.
 
 ## How to contribute
 
-1. Add your daily practice or completed task to your folder in [`student's-work`](student%27s-work/).
-2. Use a clear filename that describes the work, such as `day4_forms.html`.
-3. Keep shared lesson materials in [`common/html`](common/html).
+1. Add your practice or completed task to your folder in [`student's-work`](student%27s-work).
+2. Use a descriptive filename, such as `day4_forms.html`.
+3. Keep shared lesson materials in the appropriate folder under [`common`](common).
 4. Open a pull request so the batch can review and share your work.
 
 ---
@@ -65,3 +98,60 @@ Thanks to everyone who contributes lessons and daily practice. Select a profile 
 <div align="center">
   Made for learning, practicing, and building together.
 </div>
+
+## Contributors
+
+Ranked by commit contributions to this repository. Counts may change as people contribute.
+
+<table>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/Akshay02-cmd"><img src="https://github.com/Akshay02-cmd.png?size=96" width="64" height="64" style="border-radius:50%" alt="Akshay02-cmd profile photo"></a></td>
+      <td><strong>1. <a href="https://github.com/Akshay02-cmd">Akshay02-cmd</a></strong><br>41 commits</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/siddhisachinsangale10-glitch"><img src="https://github.com/siddhisachinsangale10-glitch.png?size=96" width="64" height="64" style="border-radius:50%" alt="siddhisachinsangale10-glitch profile photo"></a></td>
+      <td><strong>2. <a href="https://github.com/siddhisachinsangale10-glitch">siddhisachinsangale10-glitch</a></strong><br>11 commits</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/kartikihasnale99"><img src="https://github.com/kartikihasnale99.png?size=96" width="64" height="64" style="border-radius:50%" alt="kartikihasnale99 profile photo"></a></td>
+      <td><strong>3. <a href="https://github.com/kartikihasnale99">kartikihasnale99</a></strong><br>8 commits</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/ankitasarode69"><img src="https://github.com/ankitasarode69.png?size=96" width="64" height="64" style="border-radius:50%" alt="ankitasarode69 profile photo"></a></td>
+      <td><strong>4. <a href="https://github.com/ankitasarode69">ankitasarode69</a></strong><br>6 commits</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/SrushtiPawar123"><img src="https://github.com/SrushtiPawar123.png?size=96" width="64" height="64" style="border-radius:50%" alt="SrushtiPawar123 profile photo"></a></td>
+      <td><strong>5. <a href="https://github.com/SrushtiPawar123">SrushtiPawar123</a></strong><br>6 commits</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/patilishita2007-afk"><img src="https://github.com/patilishita2007-afk.png?size=96" width="64" height="64" style="border-radius:50%" alt="patilishita2007-afk profile photo"></a></td>
+      <td><strong>6. <a href="https://github.com/patilishita2007-afk">patilishita2007-afk</a></strong><br>5 commits</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/shravanibhandare31"><img src="https://github.com/shravanibhandare31.png?size=96" width="64" height="64" style="border-radius:50%" alt="shravanibhandare31 profile photo"></a></td>
+      <td><strong>7. <a href="https://github.com/shravanibhandare31">shravanibhandare31</a></strong><br>4 commits</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/adityapatil182006-netizen"><img src="https://github.com/adityapatil182006-netizen.png?size=96" width="64" height="64" style="border-radius:50%" alt="adityapatil182006-netizen profile photo"></a></td>
+      <td><strong>8. <a href="https://github.com/adityapatil182006-netizen">adityapatil182006-netizen</a></strong><br>2 commits</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/aditisurwade05"><img src="https://github.com/aditisurwade05.png?size=96" width="64" height="64" style="border-radius:50%" alt="aditisurwade05 profile photo"></a></td>
+      <td><strong>9. <a href="https://github.com/aditisurwade05">aditisurwade05</a></strong><br>2 commits</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/chavantanvi490-hash"><img src="https://github.com/chavantanvi490-hash.png?size=96" width="64" height="64" style="border-radius:50%" alt="chavantanvi490-hash profile photo"></a></td>
+      <td><strong>10. <a href="https://github.com/chavantanvi490-hash">chavantanvi490-hash</a></strong><br>2 commits</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/aartishinde2026-bot"><img src="https://github.com/aartishinde2026-bot.png?size=96" width="64" height="64" style="border-radius:50%" alt="aartishinde2026-bot profile photo"></a></td>
+      <td><strong>11. <a href="https://github.com/aartishinde2026-bot">aartishinde2026-bot</a></strong><br>1 commit</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/kalyaniahire20005-sys"><img src="https://github.com/kalyaniahire20005-sys.png?size=96" width="64" height="64" style="border-radius:50%" alt="kalyaniahire20005-sys profile photo"></a></td>
+      <td><strong>12. <a href="https://github.com/kalyaniahire20005-sys">kalyaniahire20005-sys</a></strong><br>1 commit</td>
+    </tr>
+  </tbody>
+</table>
