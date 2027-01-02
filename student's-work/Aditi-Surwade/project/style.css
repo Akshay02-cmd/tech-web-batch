@@ -35,11 +35,11 @@ header h2{
 section{
     border-top: 1px solid black;
 }
-.skils{
+.skills{
     min-height: 100px;
 }
 .skills h3{
-    font-weight: 600;
+    font-weight
     font-size: 18px;
 }
 span{
@@ -75,36 +75,7 @@ span{
     font-size: 1.1rem;
     line-height: 1.15;
 }
-.pr3{
-    background-color: #0c77cf;
-    border:2px solid black;
-    border-left-width: 10px;
-    border-left-color: #615788;
-    padding: 16px 20px;
-    margin-bottom: 14px;
-    font-size: 1.1rem;
-    line-height: 1.15;
-}
-.pr4{
-    background-color: #c5cdd3;
-    border:2px solid black;
-    border-left-width: 10px;
-    border-left-color: #7f321b;
-    padding: 16px 20px;
-    margin-bottom: 14px;
-    font-size: 1.1rem;
-    line-height: 1.15;
-}
-.pr5{
-    background-color: #eef3f7;
-    border:2px solid black;
-    border-left-width: 10px;
-    border-left-color: #0e0101;
-    padding: 16px 20px;
-    margin-bottom: 14px;
-    font-size: 1.1rem;
-    line-height: 1.15;
-}
+
 footer{
     border-top:1px solid black;
     margin: top 20px;
